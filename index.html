@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CherryHamper | Corporate gifting</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#top">CherryHamper</a><button id="menu" aria-label="Menu" aria-expanded="false">Menu</button><nav id="nav"><a href="#collections">Collections</a><a href="#occasions">Occasions</a><a href="#shop">Shop</a><a href="#builder">Build a hamper</a><a href="#enquiry">Enquire</a></nav><a class="btn small" href="#builder">Hamper <b id="count">0</b></a></header>
+<main id="top">
+<section class="hero"><div><h1>Make Every Gesture Memorable.</h1><p>Thoughtfully assembled, branded gift hampers for your employees, clients and partners.</p><a class="btn" href="#shop">Explore Gift Collection</a> <a class="btn ghost" href="#builder">Create Your Hamper</a></div><div class="photo" data-img="1549465220-1a8b9238cd48" data-alt="Wrapped gift boxes"></div></section>
+<section id="collections"><h2>Gift collections</h2><div class="cats" id="cats"></div></section>
+<section id="occasions" class="band"><h2>Gifting for the moment</h2><p>Choose an occasion to see gifts suited to it.</p><div class="chips" id="occ"></div></section>
+<section><h2>How it works</h2><ol class="steps"><li><h3>Explore products</h3><p>Browse by category or occasion.</p></li><li><h3>Select gifts and packaging</h3><p>Combine items into one hamper.</p></li><li><h3>Add your branding</h3><p>Upload a logo and preview it.</p></li><li><h3>Prepare your enquiry</h3><p>Download a brief to send for a bulk quote.</p></li></ol></section>
+<section id="shop"><h2 id="shopTitle">Featured products and catalogue</h2><input id="search" type="search" placeholder="Search gifts" aria-label="Search gifts"><div class="chips" id="filters"></div><div class="grid" id="grid"></div></section>
+<section id="builder" class="band"><h2>Build your hamper</h2><div class="builder"><div>
+<h3>Your gifts</h3><div id="selected"></div>
+<h3>Packaging</h3><div class="chips" id="packs"></div>
+<h3>Branding</h3><div class="fields"><label>Company name<input id="brand" maxlength="28"></label><label>Logo (PNG, JPG, SVG, up to 2 MB)<input id="file" type="file" accept=".png,.jpg,.jpeg,.svg"></label><label>Placement<select id="place"><option>Centre</option><option>Top left</option><option>Bottom right</option><option>Hang tag</option></select></label><label>Print colour<select id="ink"><option value="#d9b86c">Gold foil</option><option value="#ffffff">White</option><option value="#222222">Charcoal</option><option value="#b9654a">Terracotta</option><option value="original">Original logo colours</option></select></label></div><p id="fileMsg" role="status">Colour tinting works best with a transparent PNG or SVG.</p>
+<h3>Order details</h3><div class="fields" id="order"></div></div>
+<aside><div id="preview" role="img" aria-label="Packaging preview"></div><p>Illustrative preview. Final print proof may differ.</p><p id="total"></p></aside></div></section>
+<section id="enquiry"><h2>Bulk enquiry</h2><p>This prototype sends nothing. Download your brief and share it with the CherryHamper team.</p><form id="form" class="fields"></form></section>
+<section class="band trust"><div><h3>Proof before production</h3><p>Approve artwork before anything is printed.</p></div><div><h3>Built for bulk</h3><p>Plan quantities, budgets and delivery dates up front.</p></div><div><h3>Clear pricing</h3><p>Indicative prices here; a written quote confirms taxes and freight.</p></div></section>
+</main><footer><b class="logo">CherryHamper</b><p>Corporate gifting for teams, clients and partners.</p><a href="#shop">Shop</a> <a href="#enquiry">Bulk enquiry</a></footer>
+<dialog id="dlg"></dialog><script src="app.js"></script></body></html>
