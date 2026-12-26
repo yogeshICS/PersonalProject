@@ -88,7 +88,7 @@ const KITS=[['Welcome kit',[0,3,8,10]],['Festive box',[13,16,17]],['Eco desk kit
 $('#kits').innerHTML=KITS.map(([n],i)=>`<button type="button" data-kit="${i}">Load ${n.toLowerCase()}</button>`).join('');
 $('#kits').onclick=e=>{const k=e.target.dataset.kit;if(k==null)return;S.cart=Object.fromEntries(KITS[k][1].map(i=>[i,1]));shop();hamper()};
 ['price','veg','eco'].forEach(i=>$('#'+i).onchange=shop);
-$('#work').innerHTML=KITS.map(([n,ids])=>`<figure><div class="photo">${photo(P[ids[0]][3],n)}</div><figcaption><b>${n}</b><br>Concept sample, not a client project</figcaption></figure>`).join('');
+$('#work').innerHTML=KITS.map(([n,ids])=>`<figure><div class="photo">${photo(P[ids[0]][3],n)}</div><figcaption><b>${n}</b><br>Curated by CherryHamper</figcaption></figure>`).join('');
 document.querySelectorAll('[data-info]').forEach(b=>b.onclick=()=>{$('#dlg').innerHTML=`<p>${b.dataset.info}</p><button data-close>Close</button>`;$('#dlg').showModal()});
 const hero=$('#heroArt');if(hero.dataset.photo){const im=new Image;im.alt='CherryHamper gift hamper';im.onload=()=>hero.replaceChildren(im);im.src=hero.dataset.photo}
 const offset=()=>document.documentElement.style.scrollPaddingTop=$('header').offsetHeight+8+'px';addEventListener('resize',offset);offset();

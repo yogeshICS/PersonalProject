@@ -25,3 +25,9 @@ dialog{border:0;padding:24px;max-width:460px;width:92%}dialog .photo{aspect-rati
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}.logos{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}.logos span{border:1px dashed #9aa596;padding:14px 24px}blockquote{margin:0;font:1.15rem/1.5 'Playfair Display',serif}cite{display:block;font:14px 'DM Sans',sans-serif;margin-top:8px}figure{margin:0}figure svg{width:100%;border-radius:4px}
 .quick{margin-top:12px}.quick select{width:auto}.quick input{width:auto}footer button{border-color:#fff}
 #bar{position:fixed;bottom:0;left:0;right:0;z-index:4;background:var(--g);color:#fff;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));font-size:14px}#bar[hidden]{display:none}#bar a{color:#fff}.has-bar{padding-bottom:76px}
+
+/* v3 alignment */
+.grid{align-items:stretch}.card .photo,.card:nth-child(n) .photo,.cats .photo,#work .photo{aspect-ratio:4/5;width:100%}.card h3{line-height:1.3;min-height:2.6em}.card .row{margin-top:10px}.cats{align-items:start}
+#work{grid-template-columns:repeat(3,1fr);margin-top:24px}#work .photo{aspect-ratio:4/3}
+.logos{justify-content:space-between;align-items:center;border-block:1px solid var(--sage);padding:20px 0}.logos svg{width:170px;height:48px}
+@media(max-width:560px){#work{grid-template-columns:1fr}.logos{justify-content:center}.card .row button{width:100%}}
