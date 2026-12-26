@@ -18,3 +18,10 @@ dialog{border:0;padding:24px;max-width:460px;width:92%}dialog .photo{aspect-rati
 @media(max-width:900px){.hero,.builder{grid-template-columns:1fr}.cats{grid-template-columns:repeat(2,1fr)}.steps,.trust{grid-template-columns:1fr 1fr}aside{position:static;order:-1}#menu{display:block;margin-left:auto;padding:6px 10px}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--iv);padding:16px 5vw;flex-direction:column}nav.open{display:flex}header{gap:10px}}
 @media(max-width:560px){.fields,.steps,.trust{grid-template-columns:1fr}.logo{font-size:1.15rem}.grid{grid-template-columns:1fr 1fr;gap:24px 12px}section{padding:48px 5vw}.card button{padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* v2 */
+.mark{width:32px;height:32px;vertical-align:-8px;margin-right:8px}.art svg{width:100%;max-height:74vh}.art img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.photo{border-radius:6px;box-shadow:0 14px 28px -18px #173f3199}.card:nth-child(4n+2) .photo,.card:nth-child(4n+3) .photo{aspect-ratio:1}.grid{align-items:end}.photo em{position:absolute;left:8px;top:8px;background:var(--iv);font:500 11px/1.4 'DM Sans',sans-serif;padding:3px 8px;border-radius:3px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}.logos{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}.logos span{border:1px dashed #9aa596;padding:14px 24px}blockquote{margin:0;font:1.15rem/1.5 'Playfair Display',serif}cite{display:block;font:14px 'DM Sans',sans-serif;margin-top:8px}figure{margin:0}figure svg{width:100%;border-radius:4px}
+.quick{margin-top:12px}.quick select{width:auto}.quick input{width:auto}footer button{border-color:#fff}
+#bar{position:fixed;bottom:0;left:0;right:0;z-index:4;background:var(--g);color:#fff;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));font-size:14px}#bar[hidden]{display:none}#bar a{color:#fff}.has-bar{padding-bottom:76px}
